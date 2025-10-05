@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Softguide</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      background: #0a9a04;
+      color: #fff;
+      padding: 20px;
+      margin: 0;
+    }
+    .container {
+      margin-top: 50px;
+    }
+    a {
+      display: inline-block;
+      margin: 15px;
+      padding: 15px 30px;
+      background: #0a9a04;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 18px;
+      transition: background 0.3s;
+    }
+    a:hover {
+      background: #27e820;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎥 RTSP Camera List</h1>
+  <div class="container">
+    <a href="/player?src=cam0.m3u8">Camera 1</a>
+    <a href="/player?src=cam1.m3u8">Camera 2</a>
+    <a href="/player?src=cam2.m3u8">Camera 3</a>
+  </div>
+</body>
+</html>
